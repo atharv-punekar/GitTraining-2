@@ -9,3 +9,4 @@ This Assignment is for understanding squash commits concept.
 Also uses rebase.
 
 This is WRONG commit
+For Assignmet No 6
